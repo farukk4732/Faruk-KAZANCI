@@ -1,0 +1,8 @@
+{
+  "name": "Remix Huzur Vakti",
+  "description": "Namaz vakitleri, kıble pusulası, Kur\u0027an-ı Kerim, akıllı zikirmatik, kaza takibi, çevrimdışı çalışma ve biyometrik güvenlik sunan kapsamlı İslami asistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

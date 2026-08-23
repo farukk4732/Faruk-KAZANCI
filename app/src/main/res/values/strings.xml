@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Huzur Vakti</string>
+    <string name="nav_prayer_times">Vakitler</string>
+    <string name="nav_qibla">Kıble</string>
+    <string name="nav_quran">Kur\'an-ı Kerim</string>
+    <string name="nav_dhikr">Zikirmatik</string>
+    <string name="nav_tracker">İbadet &amp; Kaza</string>
+    <string name="nav_profile">Profil</string>
+    <string name="nav_settings">Ayarlar</string>
+</resources>
